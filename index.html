@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D贪吃蛇</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <!-- 游戏启动界面 -->
+  <div id="startScreen">
+    <div id="gameTitle">3D贪吃蛇</div>
+    <button id="startButton">开始游戏</button>
+  </div>
+  
+  <!-- 游戏界面元素 -->
+  <div id="score">分数: 0</div>
+  <div id="gameOver">
+    游戏结束!
+    <div id="finalScore">最终分数: 0</div>
+    <button id="restartButton">重新开始</button>
+  </div>
+  
+  <!-- 控制说明 -->
+  <div id="controls">
+    <div>控制: <span class="control-key">↑</span> <span class="control-key">↓</span> <span class="control-key">←</span> <span class="control-key">→</span></div>
+  </div>
+  
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
